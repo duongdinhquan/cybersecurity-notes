@@ -160,13 +160,13 @@ Chạy agent trên máy pivoting
 
 Cấu hình interface
 ```
-# Tạo interface TUN
+# Tạo interface TUN (bash mới)
 sudo ip tuntap add user $(whoami) mode tun ligolo
 
-# Bật interface
+# Bật interface(bash mới)
 sudo ip link set ligolo up
 
-# check
+# check(bash mới)
 ip addr show ligolo
 
 # check session and select session
@@ -175,8 +175,8 @@ session    # then type number session to access this session
 # Start tunnel
 start
 
-# add route 
-sudo ip route add  dải_ip_máy_pivoting/<mark> dev ligolo
+# add route session
+sudo ip route add  dải_ip_máy_pivoting/<mark> dev ligolo 
 # sudo ip route add 172.16.0.0/16 dev ligolo
 
 ```
