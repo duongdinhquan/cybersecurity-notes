@@ -445,3 +445,29 @@ Một số trang web chấp nhận tham số của một function rồi thực t
 
 ### Dom Clobbering
 Nhận biết: `var someObject = window.someObject || {}`
+
+## JSFuck
+### reference 
+https://jsfuck.com/
+
+https://js.retn0.kr/ (tạo chuỗi jsfuck ngắn hơn)
+
+### Lý thuyết
+JSFuck là một kỹ thuật lập trình và biểu diễn mã JavaScript (JavaScript Obfuscation) mà chỉ sử dụng đúng 6 ký tự:
+```
+[
+
+]
+
+(
+
+)
+
+!
+
++
+```
+Nó vẫn là JavaScript hợp lệ và được JavaScript Engine xử lý bình thường.
+
+Sử dụng công cụ `https://jsfuck.com/` để hỗ trợ chuyển code js sang dạng JSFuck<br>
+https://js.retn0.kr/ (tạo chuỗi jsfuck ngắn hơn)
