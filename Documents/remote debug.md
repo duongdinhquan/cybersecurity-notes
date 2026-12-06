@@ -296,3 +296,13 @@ services:
   ]
 }
 ```
+### Cách dễ nhất
+Chỉ cần thêm vào service Node.js trong `docker-compose.yml`:
+```YAML
+environment:
+  NODE_OPTIONS: "--inspect=0.0.0.0:9229"
+
+ports:
+  - "127.0.0.1:9229:9229"
+```
+Sau đó: `docker compose up -d --build`
