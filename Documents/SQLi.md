@@ -1,5 +1,10 @@
+
 ## một số thư viện thực hiện `Client-side SQL Formatting`
-**mysql**
+### reference
+https://flattsecurity.medium.com/finding-an-unseen-sql-injection-by-bypassing-escape-functions-in-mysqljs-mysql-90b27f6542b4
+
+### phân tích
+**mysqljs/mysql**
 
 Điều kiện: target không có kiểm tra `typeof`
 
